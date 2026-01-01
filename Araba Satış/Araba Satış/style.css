@@ -1,0 +1,87 @@
+﻿body {
+    font-family: "Lato", sans-serif;
+}
+
+.navbar-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+}
+
+/* List Cars */
+.car-card {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+    .car-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3) !important;
+        border-color: #ececec;
+    }
+
+/* Home */
+.home-container {
+    background: #ececec;
+}
+
+.home-content {
+    margin: 125px 0 !important;
+}
+
+/* Login and Register */
+.login-container {
+    background: #ececec;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-content {
+    background: #385170;
+    width: 500px;
+    border-radius: 20px;
+}
+
+.login-logout-button {
+    background-color: #9fd3c7;
+}
+
+.navbar-container {
+    background-color: #142d4c;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+}
+
+    .navbar-nav .nav-link i {
+        color: white !important;
+    }
+
+/* Contact */
+.contact-wrapper {
+    background-color: red;
+    padding: 40px;
+    height: 100vh;
+    border-radius: 20px;
+}
+
+/* Footer */
+.footer-container {
+    background-color: #142d4c;
+}
+
+    .footer-container a, .footer-container p {
+        color: white !important;
+    }
+
+/* Contact */
+.message-box {
+    width: 400px;
+}
+
+@media (max-width: 768px) {
+    .message-box {
+        width: 150px;
+        height: 150px;
+    }
+}

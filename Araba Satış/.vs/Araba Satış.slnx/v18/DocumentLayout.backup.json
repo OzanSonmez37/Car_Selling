@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\araba sat\u0131\u015F\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|solutionrelative:araba sat\u0131\u015F\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|c:\\users\\pc\\source\\repos\\araba sat\u0131\u015F\\araba sat\u0131\u015F\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|solutionrelative:araba sat\u0131\u015F\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\araba sat\u0131\u015F\\layout.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|solutionrelative:araba sat\u0131\u015F\\layout.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\araba sat\u0131\u015F\\addcars.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|solutionrelative:araba sat\u0131\u015F\\addcars.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\araba sat\u0131\u015F\\aboutus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|solutionrelative:araba sat\u0131\u015F\\aboutus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\araba sat\u0131\u015F\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B00BAD15-8E33-4CDC-8394-EDF6CBCC38DB}|Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F.csproj|solutionrelative:araba sat\u0131\u015F\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Layout.Master",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\Layout.Master",
+              "RelativeDocumentMoniker": "Araba Sat\u0131\u015F\\Layout.Master",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\Layout.Master",
+              "RelativeToolTip": "Araba Sat\u0131\u015F\\Layout.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-08T07:12:59.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Araba Sat\u0131\u015F\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\Login.aspx.cs",
+              "RelativeToolTip": "Araba Sat\u0131\u015F\\Login.aspx.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:13:09.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\style.css",
+              "RelativeDocumentMoniker": "Araba Sat\u0131\u015F\\style.css",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\style.css",
+              "RelativeToolTip": "Araba Sat\u0131\u015F\\style.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-05T07:04:13.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\Home.aspx",
+              "RelativeDocumentMoniker": "Araba Sat\u0131\u015F\\Home.aspx",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\Home.aspx",
+              "RelativeToolTip": "Araba Sat\u0131\u015F\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-03T10:23:58.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddCars.aspx",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\AddCars.aspx",
+              "RelativeDocumentMoniker": "Araba Sat\u0131\u015F\\AddCars.aspx",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\AddCars.aspx",
+              "RelativeToolTip": "Araba Sat\u0131\u015F\\AddCars.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-03T10:07:12.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AboutUs.aspx",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\AboutUs.aspx",
+              "RelativeDocumentMoniker": "Araba Sat\u0131\u015F\\AboutUs.aspx",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Araba Sat\u0131\u015F\\Araba Sat\u0131\u015F\\AboutUs.aspx",
+              "RelativeToolTip": "Araba Sat\u0131\u015F\\AboutUs.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-02T18:39:50.173Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
